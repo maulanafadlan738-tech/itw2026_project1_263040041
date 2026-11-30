@@ -26,8 +26,13 @@ body {
     margin: 0 auto;
 }
 
-.nav-bar {
-    background-color: white;
+
+.nav-bar button {
+    display: inline-block;
+    margin: 10px;
+    text-decoration: none;
+    border-radius: 25px;
+    padding: 12px 30px;
 }
 
 
@@ -40,7 +45,6 @@ body {
     border-radius: 20px;
     margin: auto;
     padding: 20px;
-    float: right;
 }
 
 .Skills {
@@ -57,4 +61,9 @@ body {
 
 .Certificate {
     background-color: white;
+}
+
+footer {
+    background-color: #002976;
+    color: white;
 }
