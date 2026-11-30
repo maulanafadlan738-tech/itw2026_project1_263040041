@@ -1,0 +1,60 @@
+/* Font gua */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background-color: #f5f5f5;
+    line-height: 1.6;
+    min-height: 100vh;
+    }
+
+.head {
+     background: linear-gradient(to right, #005665, #002976);
+      color: #ffffff;
+}
+
+.head img {
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+    margin: 0 auto;
+}
+
+.nav-bar {
+    background-color: white;
+}
+
+
+
+.about {
+    background-color: white;
+    border: 1px solid #4d4d4d;
+    height: 500px;
+    width: 500px;
+    border-radius: 20px;
+    margin: auto;
+    padding: 20px;
+    float: right;
+}
+
+.Skills {
+    background-color: white;
+}
+
+.Projects {
+    background-color: white;
+}
+
+.Contact {
+    background-color: white;
+}
+
+.Certificate {
+    background-color: white;
+}
