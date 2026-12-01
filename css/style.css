@@ -26,6 +26,9 @@ body {
     margin: 0 auto;
 }
 
+.nav ul {
+    list-style: none;
+}
 
 .nav-bar button {
     display: inline-block;
@@ -39,7 +42,6 @@ body {
 
 .about {
     background-color: white;
-    border: 1px black;
 }
 
 .Skills {
@@ -67,4 +69,8 @@ footer {
     color: white;
     text-align: center;
     background: linear-gradient(to right, #005665, #002976);
+}
+
+.about p {
+    color: crimson;
 }
