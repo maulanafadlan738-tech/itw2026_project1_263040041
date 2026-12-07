@@ -8,26 +8,35 @@
 </head>
 <body>
 
-    <!-- HEADER -->
-        <div class="head">
-            <section class="hero">
-                <h1>Fadlan Maulana</h1>
-                <h2>IT Enthusiast & System Administrator</h2>
-                <p>Mahasiswa Teknik Informatika</p>
-                <img src="img/hero.webp" alt="Foto Fadlan Maulana">
-            </section>
-            <section class="nav">
-                <ul>
-                    <button><li><a href="#About">About</a></li></button>
-                    <button><li><a href="#Skills">Skills</a></li></button>
-                    <button><li><a href="#Projects">Projects</a></li></button>
-                    <button><li><a href="#Contact">Contact</a></li></button>
-                    <button><li><a href="#social-media">Social Media</a></li></button>
-                    <button><li><a href="#Certificate">Certificate</a></li></button>
-                </ul>
-            </nav>
-        </div>
+    <!-- BUAT HEADER STICKYYYY -->
+        <header class="header">
+                <div class="hero">
+                        <div class="htagline">
+                            <h1>Fadlan Maulana</h1>
+                            <p>IT Enthusiast & System Administrator</p>
+                        </div>
+                </div>
 
+                <nav class="nav" aria-label="navigasi-utama">
+                        <ul>
+                            <li><a href="#About" class="btn">About</a></li>
+                            <li><a href="#Skills" class="btn">Skills</li>
+                            <li><a href="#Projects" class="btn">Projects</a></li>
+                            <li><a href="#Contact" class="btn">Contact</a></li>
+                            <li><a href="#Social-media" class="btn">Social Media</a></li>
+                            <li><a href="#Certificate" class="btn">Certificate</a></li>
+                        </ul>
+                </nav>
+        </header>
+
+        <!-- INI BUAT FOTO -->
+            <div class="imgh">
+                <blockquote>
+                    <img src="img/hero.webp" alt="Fadlan Maulana" height="200px" width="200px">
+                    <p>"Falling Down 1000 Times, But Never Give Up!"</p>
+                    <cite>- Fadlan Maulana</cite>
+                </blockquote>
+             </div>
     <!-- MAIN -->
 
      <main>
@@ -63,9 +72,30 @@
         <section id="Projects">
             <h2>Projects :</h2>
                 <ul>
-                    <li><button><a href="https://github.com/maulanafadlan738-tech/Pkl-linux-devops" target="_blank">DEVOPS</a></button></li>
-                    <li><button><a href="https://github.com/maulanafadlan738-tech/GestureAI" target="_blank">MACHINE LEARNING</a></button></li>
-                    <li><button><a href="https://github.com/maulanafadlan738-tech/itw2026_263040041" target="_blank">ITW</a></button></li>
+                    <li>
+                        <article class="project-card">
+                            <img src="" alt="Tampilan proyek Linux dan DevOps" width="400" height="250">
+                            <h3>DevOps</h3>
+                            <p>Dokumentasi praktik konfigurasi server Linux, layanan jaringan, dan dasar DevOps.</p>
+                            <a href="https://github.com/maulanafadlan738-tech/Pkl-linux-devops" target="_blank" rel="noopener noreferrer" class="btn">Check my Reposiroty</a>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="project-card">
+                            <img src="" alt="Tampilan proyek latihan web dasar ITW 2026" width="400" height="250">
+                            <h3>Internet dan Teknologi Web</h3>
+                            <p>Dokumentasi praktik konfigurasi server Linux, layanan jaringan, dan dasar DevOps.</p>
+                            <a href="https://github.com/maulanafadlan738-tech/itw2026_263040041" target="_blank" rel="noopener noreferrer" class="btn">Check my Repository</a>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="project-card">
+                            <img src="" alt="Tampilan proyek Gesture AI menggunakan Machine Learning" width="400" height="250">
+                            <h3>Machine Learning</h3>
+                            <p>Pengerjaan Projek ML Dengan Bantuan AI dengan menggunakan bahasa python.</p>
+                            <a href="https://github.com/maulanafadlan738-tech/GestureAI" target="_blank" rel="noopener noreferrer" class="btn">Check my Repository</a>
+                        </article>
+                    </li>
                 </ul>
         </section>
     </div>
@@ -73,24 +103,60 @@
     <div class="contact">
         <section id="Contact">
             <h2>Contact :</h2>
-            <p>Email: fadlanmaulana221022@gmail.com</p>
-            <p>Phone: +62 812 3456 7890</p>
+            <form action="#" method="post">
+            <table cellpadding="4">
+                <tr>
+                <td><label for="nama">Nama :</label></td>
+                    <td><input type="text" name="nama" id="nama" placeholder="Masukkan Nama Anda" autocomplete="name" required></td>
+                </tr>
+
+                <tr>
+                <td><label for="email">Email :</label></td>
+                    <td><input type="email" name="email" id="email" placeholder="Masukkan Email Anda" autocomplete="email" required></td>
+                </tr>
+
+                <tr>
+                <td><label for="pesan">Pesan :</label></td>
+                    <td><textarea name="pesan" id="pesan" placeholder="Masukkan Pesan Anda" required></textarea></td>
+                </tr>
+                </table>
+
+                <button type="submit" class="btn">Kirim</button>
+            </form>
         </section>
     </div>
 
-    <div class="social media">
-        <section id="social-media">
+    <div class="socialmedia">
+
+        <section id="Social-media">
             <h2>Social Media :</h2>
-            <p><button><a href="">LinkedIN</a></button></p>
-            <p><button><a href="">Instagram</a></button></p>
-            <p><button><a href="">Github</a></button></p>
+             <p>
+                <a href="https://www.linkedin.com/in/fadlan-maulana-738-tech" target="_blank" rel="noopener noreferrer" class="btn btn-sosmed">
+                <img src="img/instagram.png" alt="Instagram" height="24px" width="24px">
+                <span>LinkedIn</span>
+                </a>    
+            </p> 
+            <p>
+                <a href="https://www.instagram.com/fadlannmaulanaa_?lqvp=MWZwNjBsYXUwYmV2dQ==" target="_blank" rel="noopener noreferrer" class="btn btn-sosmed">
+                <img src="img/instagram.png" alt="Instagram" height="24px" width="24px">
+                <span>Instagram</span>
+                </a>
+            </p>
+            <p>
+                <a href="https://github.com/maulanafadlan738-tech?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-sosmed">
+                <img src="img/github-sign.png" alt="GitHub" height="24px" width="24px">
+                <span>Github</span>
+            </a>
+        </p>
         </section>
     </div>
 
     <div class="certificate">
         <section id="Certificate">
             <h2>Certificate :</h2>
-            <p><button><a href="https://drive.google.com/drive/folders/14BBKqek0BHkvZAQ0o7tO6hCT9eyEU_1a?usp=drive_link" target="_blank">Google Drive</a></button></p>
+            <p>
+                <a href="https://drive.google.com/drive/folders/14BBKqek0BHkvZAQ0o7tO6hCT9eyEU_1a?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn">Google Drive</a>
+            </p>
         </section>
     </div>
 
@@ -99,7 +165,7 @@
      <!-- FOOTER -->
     <footer>
         <p>&copy; 2026 Fadlan. All Rights Reserved.</p>
-        <p>JasaWeb: <button><a href="fadlanmaulana221022@gmail.com">JASA-WEB</a></button></p>
+        <p>JasaWeb: <button><a href="mailto:fadlanmaulana221022@gmail.com" target="_blank">JASA-WEB</a></button></p>
     </footer>
 </body>
 </html>
