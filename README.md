@@ -11,11 +11,11 @@
 Website ini merupakan tugas yang Harus di penuhi dalam mata kuliah Internet dan Teknologi Web, dengan dosen Pengampu Bapa Sandhika Galih ST., MT.,
 
 ## Desain 
-- Palet Warna   : 
-- Font          :
+- Palet Warna   : Biru
+- Font          : Putih
 
 ## Kredit aset
-- Foto hero oleh
+- Foto hero oleh : Fadlan Maulana Picture
 
 ## AI Log
 
