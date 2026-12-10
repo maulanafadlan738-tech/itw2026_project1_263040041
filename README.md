@@ -11,12 +11,18 @@
 Website ini merupakan tugas yang Harus di penuhi dalam mata kuliah Internet dan Teknologi Web, dengan dosen Pengampu Bapa Sandhika Galih ST., MT.,
 
 ## Desain 
-- Palet Warna   : Biru
-- Font          : Putih
+- Palet Warna   : Hijau & Putih, Karena Warna Tersebut Merupakan Warna Kesukaan saya serta perpaduan yang cocok
+- Font          : Putih, Karena putih menjadi warna netral yang cocok untuk Web potfolio yang
+                  yang telah saya buat
 
 ## Kredit aset
 - Foto hero oleh : Fadlan Maulana Picture
 
 ## AI Log
+| Tanggal   | Tool  | Untuk apa               | Yang saya ambil                             |
+|-----------|-------|------------------       |----------------------------------------     |
+|2026-12-10 |ChatGPT|Referensi Layout         |Navigasi dan Layout                          |
+|2026-12-10 |Gemini |Referensi Pallet Warna   |Warna Hijau referensi Tokped dan Edilink     |
+|2026-12-10 |Gemini |Pengertian clamp dan root|Realisasi dari Kedua Command Tersebut        |
 
 ## Bonus yang di klaim
