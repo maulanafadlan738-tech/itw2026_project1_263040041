@@ -179,7 +179,8 @@ img {
     max-width: 100%;
     display: block;
 }
-
+/* 
+INI SEBELUMNYA 
 .imgh {
     justify-content: center;
     align-items: center;
@@ -210,7 +211,193 @@ img {
 .imgh cite {
     color: var(--teks-sekunder);
     font-style: normal;
+}  */
+
+/* INI YANG BARUUU BUAT IMGH */
+
+.imgh {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    align-items: stretch;
+    padding: 25px;
+    background-color: var(--bg-kotak);
+    border-radius: 12px;
+    animation: munculPelan 600ms ease;
+    margin-bottom: 20px;
 }
+/* BAGIAN PROFILE KIRI */
+.hero-profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 15px;
+    color: var(--bg-kotak);
+    background-color: var(--teks-utama);
+    border-radius: 10px;
+}
+.hero-label {
+    align-self: flex-start;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: var(--bg-kotak);
+    margin-bottom: 20px;
+}
+.hero-profile img {
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--bg-kotak);
+    margin-bottom: 22px;
+}
+
+.hero-profile blockquote p {
+    font-size: clamp(16px, 2vw, 21px);
+    font-style: italic;
+    margin-bottom: 10px;
+}
+.hero-profile cite {
+    color: var(--bg-kotak);
+    font-style: normal;
+}
+/* bagian cv iniiii */
+.hero-cv {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: var(--teks-utama);
+    color: var(--bg-kotak);
+    padding: 25px;
+    border-radius: 10px;
+}
+.cv-label {
+    color: var(--warna-tombol-hover);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+.hero-cv h2 {
+    font-size: clamp(25px, 3vw, 38px);
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+.hero-cv h3 {
+    color: var(--bg-kotak);
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+.cv-description {
+    color: var(--bg-kotak);
+    font-size: 14px;
+    line-height: 1.7;
+}
+.cv-divider {
+    height: 1px;
+    background-color: var(--warna-tombol-hover);
+    margin: 22px 0;
+}
+/* bagian bawahny */
+.cv-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+.cv-document {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.cv-icon {
+    font-size: 30px;
+}
+.cv-document strong,
+.cv-document small {
+    display: block;
+}
+
+.cv-document strong {
+    font-size: 12px; 
+}
+
+.cv-document small {
+    color: var(--bg-kotak);
+    font-size: 11px;
+}
+/* tombol buuat download nya */
+.cv-download {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: var(--warna-tombol);
+    color: var(--teks-utama);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 12px 18px;
+    border-radius: 8px;
+    transition: 250ms ease;
+}
+.cv-download span {
+    font-size: 20px;
+}
+.cv-download:hover {
+    background-color: var(--warna-tombol-hover);
+    transform: translateY(-3px);
+}
+/* buat responsv */
+@media (min-width: 768px) {
+
+    .imgh {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        padding: 25px;
+    }
+
+    .hero-profile {
+        border-right: 2px solid rgba(255,255,255,0.7);
+        padding: 15px 25px;
+    }
+
+    .hero-label {
+        align-self: flex-start;
+    }
+
+    .hero-cv {
+        padding: 30px;
+    }
+}
+/* responsif di hp */
+@media (max-width: 480px) {
+
+    .imgh {
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .hero-cv {
+        padding: 20px;
+    }
+
+    .cv-bottom {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .cv-download {
+        width: 100%;
+    }
+
+}
+/* BATASSSSS */
+
 
 /* INI BAGIAN PENTING PISANN BUAT LAYOUT */
 main {
