@@ -4,12 +4,13 @@
 /* VARIABEL WARNA PAKE ROOT SESUAI YANG DI TUGASKAN */
 :root {
     --bg-halaman:#ffffff;
-    --bg-kotak:#16854d;
-    --bg-kotak-gelap:#10683c;
+    --bg-kotak:#3DC152;
+    --bg-kotak-gelap:#1E6B2B;
     --warna-tombol:#0a4a2a;
     --warna-tombol-hover:#06331c;
     --teks-utama:#ffffff;
     --teks-sekunder:#e6f6ed;
+    --teks-strong:#000000;
     --font-utama: "Inter", sans-serif;
 }
 /* INI BUAT RESET PENGATURAN DASARRRR */
@@ -462,7 +463,7 @@ main h2 {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    background-color: var(--bg-kotak-gelap);
+    background-color: var(--teks-sekunder);
     padding: 15px;
     border-radius: 10px;
     transition: transform 250ms ease;
@@ -481,8 +482,12 @@ main h2 {
 
 .project-card p {
     font-size: 14px;
-    color: var(--teks-sekunder);
+    color: var(--bg-kotak);
     margin-bottom: auto;
+}
+
+.project-card h3 {
+    color: var(--teks-strong);
 }
 
 /* INI BUAT CONTACT */
@@ -547,7 +552,7 @@ main h2 {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    background-color: var(--bg-kotak-gelap);
+    background-color: var(--teks-sekunder);
     padding: 15px;
     border-radius: 10px;
     transition: transform 250ms ease;
@@ -567,6 +572,10 @@ main h2 {
 
 .certificate a {
     margin: 10px;
+}
+
+.certificate-card h3 {
+    color: var(--bg-kotak);
 }
 
 /* INI BUAT FOOTER */
