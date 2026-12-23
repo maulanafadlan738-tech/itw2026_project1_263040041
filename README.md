@@ -25,5 +25,6 @@ Website ini merupakan tugas yang Harus di penuhi dalam mata kuliah Internet dan 
 |2026-12-10 |Gemini |Referensi Pallet Warna   |Warna Hijau referensi Tokped dan Edilink     |
 |2026-12-10 |Gemini |Pengertian clamp dan root|Realisasi dari Kedua Command Tersebut        |
 |2026-12-23 |ChatGPT|cara Membuat Navbar kotak3|Penggunaan Navbar yang bagus dan unik       |
+|2026-12-23 |ChatGPT|Penempatan kode favicon  |Favicon dengan ekstensi Png untuk web pribadi|
 
 ## Bonus yang di klaim
