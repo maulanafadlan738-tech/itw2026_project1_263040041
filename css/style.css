@@ -180,39 +180,6 @@ img {
     max-width: 100%;
     display: block;
 }
-/* 
-INI SEBELUMNYA 
-.imgh {
-    justify-content: center;
-    align-items: center;
-    background-color: var(--bg-kotak);
-    padding: 35px 20px;
-    border-radius: 12px;
-    margin-bottom: 20px;
-    text-align: center;
-    display: flex;
-    animation: munculPelan 600ms ease;
-}
-
-.imgh img {
-    border-radius: 50%;
-    height: 130px;
-    width: 130px;
-    border: 5px solid var(--warna-tombol);
-    margin: 0 auto 15px;
-    object-fit: cover;
-}
-
-.imgh p {
-   font-size: clamp(16px, 2.5vw, 20px);
-   font-style: italic;
-   margin-bottom: 6px; 
-}
-
-.imgh cite {
-    color: var(--teks-sekunder);
-    font-style: normal;
-}  */
 
 /* INI YANG BARUUU BUAT IMGH */
 
@@ -227,6 +194,7 @@ INI SEBELUMNYA
     animation: munculPelan 600ms ease;
     margin-bottom: 20px;
 }
+
 /* BAGIAN PROFILE KIRI */
 .hero-profile {
     display: flex;
@@ -239,6 +207,7 @@ INI SEBELUMNYA
     background-color: var(--teks-utama);
     border-radius: 10px;
 }
+
 .hero-label {
     align-self: flex-start;
     font-size: 11px;
@@ -247,6 +216,7 @@ INI SEBELUMNYA
     color: var(--bg-kotak);
     margin-bottom: 20px;
 }
+
 .hero-profile img {
     width: 145px;
     height: 145px;
@@ -261,10 +231,12 @@ INI SEBELUMNYA
     font-style: italic;
     margin-bottom: 10px;
 }
+
 .hero-profile cite {
     color: var(--bg-kotak);
     font-style: normal;
 }
+
 /* bagian cv iniiii */
 .hero-cv {
     display: flex;
@@ -275,6 +247,7 @@ INI SEBELUMNYA
     padding: 25px;
     border-radius: 10px;
 }
+
 .cv-label {
     color: var(--warna-tombol-hover);
     font-size: 11px;
@@ -282,26 +255,31 @@ INI SEBELUMNYA
     letter-spacing: 3px;
     margin-bottom: 15px;
 }
+
 .hero-cv h2 {
     font-size: clamp(25px, 3vw, 38px);
     line-height: 1.2;
     margin-bottom: 8px;
 }
+
 .hero-cv h3 {
     color: var(--bg-kotak);
     font-size: 15px;
     margin-bottom: 15px;
 }
+
 .cv-description {
     color: var(--bg-kotak);
     font-size: 14px;
     line-height: 1.7;
 }
+
 .cv-divider {
     height: 1px;
     background-color: var(--warna-tombol-hover);
     margin: 22px 0;
 }
+
 /* bagian bawahny */
 .cv-bottom {
     display: flex;
@@ -310,14 +288,17 @@ INI SEBELUMNYA
     justify-content: space-between;
     gap: 15px;
 }
+
 .cv-document {
     display: flex;
     align-items: center;
     gap: 12px;
 }
+
 .cv-icon {
     font-size: 30px;
 }
+
 .cv-document strong,
 .cv-document small {
     display: block;
@@ -331,6 +312,7 @@ INI SEBELUMNYA
     color: var(--bg-kotak);
     font-size: 11px;
 }
+
 /* tombol buuat download nya */
 .cv-download {
     display: inline-flex;
@@ -346,13 +328,16 @@ INI SEBELUMNYA
     border-radius: 8px;
     transition: 250ms ease;
 }
+
 .cv-download span {
     font-size: 20px;
 }
+
 .cv-download:hover {
     background-color: var(--warna-tombol-hover);
     transform: translateY(-3px);
 }
+
 /* buat responsv */
 @media (min-width: 768px) {
 
@@ -375,6 +360,7 @@ INI SEBELUMNYA
         padding: 30px;
     }
 }
+
 /* responsif di hp */
 @media (max-width: 480px) {
 
@@ -607,7 +593,7 @@ footer {
     }
 
 
-/* BIAR DI NAV GA JADI HAMBURGER */
+/* BIAR DI NAV JADI HAMBURGER */
 .hamburger {
     display: none;
 }
