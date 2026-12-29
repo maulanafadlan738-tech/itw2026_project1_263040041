@@ -24,7 +24,8 @@ yang telah saya buat
 |2026-12-10 |ChatGPT|Referensi Layout         |Navigasi dan Layout                          |
 |2026-12-10 |Gemini |Referensi Pallet Warna   |Warna Hijau referensi Tokped dan Edilink     |
 |2026-12-10 |Gemini |Pengertian clamp dan root|Realisasi dari Kedua Command Tersebut        |
-|2026-12-23 |ChatGPT|cara Membuat Navbar kotak3|Penggunaan Navbar yang bagus dan unik       |
+|2026-12-23 |ChatGPT|referensi   Navbar kotak3|Penggunaan Navbar yang bagus dan unik       |
 |2026-12-23 |ChatGPT|Penempatan kode favicon  |Favicon dengan ekstensi Png untuk web pribadi|
 
 ## Bonus yang di klaim
+- Favicon image selaras dengan pallet warna web : index.html, baris 9
