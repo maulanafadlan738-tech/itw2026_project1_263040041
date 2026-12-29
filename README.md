@@ -5,15 +5,15 @@
 - Nama  : Fadlan Maulana
 - NIM   : 263040041
 - Kelas : (A) Teknik Informatika
-- Live  : https://github.com/maulanafadlan738-tech/itw2026_project_263040041 
+- Live  : https://maulanafadlan738-tech.github.io/itw2026_project1_263040041/
 
 ## Deskripsi
-Website ini merupakan tugas yang Harus di penuhi dalam mata kuliah Internet dan Teknologi Web, dengan dosen Pengampu Bapa Sandhika Galih ST., MT.,
+Website ini merupakan tugas yang Harus di penuhi dalam mata kuliah Internet dan Teknologi Web, dengan dosen Pengampu Bapa Sandhika Galih, ST., MT.,
 
 ## Desain 
 - Palet Warna   : Hijau & Putih, Karena Warna Tersebut Merupakan Warna Kesukaan saya serta perpaduan yang cocok
 - Font          : Putih, Karena putih menjadi warna netral yang cocok untuk Web potfolio yang
-                  yang telah saya buat
+yang telah saya buat
 
 ## Kredit aset
 - Foto hero oleh : Fadlan Maulana Picture
