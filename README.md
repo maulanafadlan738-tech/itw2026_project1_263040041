@@ -17,7 +17,7 @@ yang telah saya buat
 
 ## Kredit aset
 - Foto hero oleh : Fadlan Maulana Picture
-- Screenshot Lighthouse : ![alt text](lighthouse.png)
+- Screenshot Lighthouse : ![alt text](image.png)
 
 ## AI Log
 | Tanggal   | Tool  | Untuk apa               | Yang saya ambil                             |
